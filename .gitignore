@@ -1,0 +1,24 @@
+# Terraform тимчасові файли та плагіни
+.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfvars
+*.tfvars.json
+.terraform.lock.hcl
+
+# Terraform плани (як той, що ми створили)
+*.plan
+
+# Python кеш та віртуальні середовища
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Архіви Lambda (оскільки вони генеруються автоматично через Terraform)
+lambda/*.zip
+
+# Логи та системні файли
+*.log
+.DS_Store
